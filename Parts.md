@@ -70,9 +70,11 @@ Or with tweezers you can briefly connect the two vias on the reset footprint, or
 
 It is highly recommended that you socket the MCU as insurance against a damaged MCU bricking half of the keyboard. Or of a year from now wanting the latest cool MCU instead of the one soldered to your keyboard with the 24 closely spaced pins it came with. So I'm only going to go over the socketed approach. (The non-socketed approach does not need any extra parts anyway beyond the square pins that came with your MCU, pin that don't work with either of the below options.)
 
-There is a combination of parts that doesn't work well. If you go with the (below) ultra low profile headers, an MCU with a mid-mount USB socket will fit most easily. With an non mid-mount USB socket, you need to leave the decoupling capacitor nestled under the MCU out of the PCBA, or desolder it. That capacitor is a bit of over-kill and certainly unneeded if you don't use a battery. It also possible that some non mid-mount MCUs with a tall USB may have the USB socket rest on the keyboard PCB, preventing the socket from closing completely flat.
+### Bad part combinations
 
-There are two main options:
+If you go with the ultra low profile headers, you need an MCU with a mid-mount USB socket. Otherwise the sockets will not close completely. And you should also leave the decoupling capacitor nestled under the MCU out of the PCBA order, or desolder it. That capacitor is a bit of over-kill and certainly unneeded if you don't use a battery.
+
+### The two main socket options
 - If you *ever* think you might want to use a wireless nice!nano, you want to use higher profile sockets to provide battery space under the facedown MCU. Of the higher profile sockets, Mil-Max has a higher profile socket that has just enough clearance for the MCU and battery. You can get similar machine pin sockets from several sources.
 
 | Part  | Type  | Count | Cost  | US Shops |
